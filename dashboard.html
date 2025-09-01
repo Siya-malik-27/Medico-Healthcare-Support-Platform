@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MediCo - Patient Dashboard</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+    <div class="top-bar">
+        <div class="top-left">
+            <span class="logo-text">Medi</span>
+            <img src="assets/icon.png" alt="MediCo Logo">
+            <span class="logo-text">Co</span>
+        </div>
+        <div class="top-right">
+            <div><img src="assets/icon1.png" class="icon"> 800 123 456</div>
+            <div><img src="assets/icon2.png" class="icon"> info@medico.com</div>
+            <div><img src="assets/icon3.png" class="icon"> Daily: 7:00am - 8:00pm
+            </div>
+        </div>
+    </div>
+
+    <div class="sidebar">
+        <div class="top-menu">
+            <h2>Patient Panel</h2>
+            <ul>
+                <li><a href="#dashboard"><i class="fas fa-home"></i> Dashboard</a></li>
+                <li><a href="#profile"><i class="fas fa-user"></i> Profile</a></li>
+                <li><a href="#book-appointment"><i class="fas fa-calendar-plus"></i> Book Appointment</a></li>
+                <li><a href="#booking-history"><i class="fas fa-history"></i> Booking History</a></li>
+                <li><a href="#medical-reports"><i class="fas fa-file-medical"></i> Medical Reports</a></li>
+            </ul>
+        </div>
+        <div class="bottom-menu">
+            <ul>
+                <li><a href="#support-center"><i class="fas fa-headset"></i> Support Center</a></li>
+                <li><a href="#"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="dashboard-container">
+            <!-- Left Column -->
+            <div class="left-column">
+                <!-- Today's Events -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2><i class="fas fa-calendar-day"></i> Today's Events</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="event">
+                        <h3>Simple Ways to Live a Healthy Lifestyle</h3>
+                        <p><i class="far fa-clock"></i> 13 May 2022, 10:00 AM</p>
+                        <p><i class="fas fa-info-circle"></i> 4 Topics · 1hr 30min · 1 Speaker · 56 Capacity</p>
+                        <button class="join-btn"><i class="fas fa-video"></i> Join Event</button>
+                    </div>
+                    <div class="event-divider"></div>
+                    <div class="event">
+                        <h3>The Ultimate Diet Plan for Beginner</h3>
+                        <p><i class="far fa-clock"></i> 15 May 2022, 01:00 PM</p>
+                        <p><i class="fas fa-info-circle"></i> 12 Topics · 2hr 45min · 2 Speakers · 90 Capacity</p>
+                        <button class="join-btn"><i class="fas fa-video"></i> Join Event</button>
+                    </div>
+                </div>
+
+                <!-- Recent Activities -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2><i class="fas fa-history"></i> Recent Activities</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="activity">
+                        <p><i class="fas fa-check-circle" style="color: #4CAF50;"></i> Appointment confirmed with Dr.
+                            Robertson</p>
+                    </div>
+                    <div class="activity">
+                        <p><i class="fas fa-file-medical" style="color: #2196F3;"></i> Lab results are available</p>
+                    </div>
+                    <div class="activity">
+                        <p><i class="fas fa-prescription" style="color: #FF9800;"></i> Prescription refill approved</p>
+                    </div>
+                    <div class="activity">
+                        <p><i class="fas fa-calendar-plus" style="color: #9C27B0;"></i> New appointment scheduled for
+                            June 22</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="right-column">
+                <!-- Calendar -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2><i class="fas fa-calendar"></i> May 2023</h2>
+                    </div>
+                    <div class="calendar">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Sun</th>
+                                    <th>Mon</th>
+                                    <th>Tue</th>
+                                    <th>Wed</th>
+                                    <th>Thu</th>
+                                    <th>Fri</th>
+                                    <th>Sat</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="other-month">30</td>
+                                    <td class="other-month">1</td>
+                                    <td class="other-month">2</td>
+                                    <td class="other-month">3</td>
+                                    <td class="other-month">4</td>
+                                    <td>5</td>
+                                    <td>6</td>
+                                </tr>
+                                <tr>
+                                    <td>7</td>
+                                    <td>8</td>
+                                    <td>9</td>
+                                    <td>10</td>
+                                    <td class="today">11</td>
+                                    <td>12</td>
+                                    <td>13</td>
+                                </tr>
+                                <tr>
+                                    <td>14</td>
+                                    <td class="has-event">15</td>
+                                    <td>16</td>
+                                    <td>17</td>
+                                    <td>18</td>
+                                    <td>19</td>
+                                    <td>20</td>
+                                </tr>
+                                <tr>
+                                    <td>21</td>
+                                    <td>22</td>
+                                    <td class="has-event">23</td>
+                                    <td>24</td>
+                                    <td>25</td>
+                                    <td>26</td>
+                                    <td>27</td>
+                                </tr>
+                                <tr>
+                                    <td>28</td>
+                                    <td>29</td>
+                                    <td>30</td>
+                                    <td>31</td>
+                                    <td class="other-month">1</td>
+                                    <td class="other-month">2</td>
+                                    <td class="other-month">3</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Upcoming Appointments -->
+                <div class="card">
+                    <div class="card-header">
+                        <h2><i class="fas fa-list-ul"></i> Upcoming Appointments</h2>
+                        <a href="#" class="view-all">View All</a>
+                    </div>
+                    <div class="appointment">
+                        <h3>Dr. Darlene Robertson</h3>
+                        <p><i class="far fa-calendar"></i> May 15, 2023 - 10:00 AM</p>
+                        <p><i class="fas fa-stethoscope"></i> Routine Checkup</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Cardiology Department, Room 304</p>
+                        <div class="appointment-actions">
+                            <button class="reschedule-btn">Reschedule</button>
+                            <button class="cancel-btn">Cancel</button>
+                        </div>
+                    </div>
+                    <div class="event-divider"></div>
+                    <div class="appointment">
+                        <h3>Dr. Esther Howard</h3>
+                        <p><i class="far fa-calendar"></i> June 22, 2023 - 2:30 PM</p>
+                        <p><i class="fas fa-stethoscope"></i> Headache Consultation</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Neurology Department, Room 205</p>
+                        <div class="appointment-actions">
+                            <button class="reschedule-btn">Reschedule</button>
+                            <button class="cancel-btn">Cancel</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Profile Section -->
+        <section id="profile" class="section">
+            <h2><i class="fas fa-user"></i> Profile</h2>
+            <div class="profile-header">
+                <img src="assets/profile-pic.jpg" alt="Profile Picture" class="profile-img">
+                <div class="profile-info">
+                    <h2>John Doe</h2>
+                    <p>Patient ID: PT-7842</p>
+                    <p>Email: john.doe@example.com</p>
+                    <p class="member-since">Member since January 15, 2021</p>
+                    <button class="btn-primary">
+                        <i class="fas fa-user-edit"></i> Edit Profile
+                    </button>
+                </div>
+            </div>
+
+            <div class="profile-details">
+                <div class="detail-card">
+                    <h3>Personal Information</h3>
+                    <div class="detail-item">
+                        <label>Full Name</label>
+                        <span>John Michael Doe</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Date of Birth</label>
+                        <span>March 15, 1985 (Age 38)</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Gender</label>
+                        <span>Male</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Contact Number</label>
+                        <span>+1 (555) 123-4567</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Address</label>
+                        <span>123 Healthcare Ave, Medical City, MC 12345</span>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Medical Information</h3>
+                    <div class="detail-item">
+                        <label>Blood Type</label>
+                        <span>O+</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Primary Physician</label>
+                        <span>Dr. Darlene Robertson</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Allergies</label>
+                        <span>Penicillin, Pollen, Shellfish</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Current Medications</label>
+                        <span>Lipitor (10mg), Metformin (500mg)</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Last Visit</label>
+                        <span>April 12, 2023</span>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Emergency Contact</h3>
+                    <div class="detail-item">
+                        <label>Name</label>
+                        <span>Jane Doe</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Relationship</label>
+                        <span>Spouse</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Phone Number</label>
+                        <span>+1 (555) 987-6543</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Email Address</label>
+                        <span>jane.doe@example.com</span>
+                    </div>
+                </div>
+
+                <div class="detail-card">
+                    <h3>Insurance Information</h3>
+                    <div class="detail-item">
+                        <label>Insurance Provider</label>
+                        <span>Blue Cross Blue Shield</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Policy Number</label>
+                        <span>BCBS-78425916</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Group Number</label>
+                        <span>G-7812</span>
+                    </div>
+                    <div class="detail-item">
+                        <label>Effective Date</label>
+                        <span>January 1, 2023 - December 31, 2023</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Book Appointment Section -->
+        <section id="book-appointment" class="section">
+            <h2><i class="fas fa-calendar-plus"></i> Book Appointment</h2>
+            <form class="appointment-form">
+                <div class="form-group">
+                    <label for="department">Department</label>
+                    <select id="department">
+                        <option value="">Select Department</option>
+                        <option value="cardiology">Cardiology</option>
+                        <option value="neurology">Neurology</option>
+                        <option value="orthopedics">Orthopedics</option>
+                        <option value="pediatrics">Pediatrics</option>
+                        <option value="dermatology">Dermatology</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="doctor">Doctor</label>
+                    <select id="doctor">
+                        <option value="">Select Doctor</option>
+                        <option value="dr-robertson">Dr. Darlene Robertson</option>
+                        <option value="dr-howard">Dr. Esther Howard</option>
+                        <option value="dr-cooper">Dr. Ralph Cooper</option>
+                        <option value="dr-jenkins">Dr. Brittany Jenkins</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="date">Date</label>
+                    <input type="date" id="date">
+                </div>
+                <div class="form-group">
+                    <label for="time">Time</label>
+                    <input type="time" id="time">
+                </div>
+                <div class="form-group" style="grid-column: span 2;">
+                    <label for="reason">Reason for Appointment</label>
+                    <textarea id="reason"
+                        placeholder="Please describe your symptoms or reason for appointment"></textarea>
+                </div>
+                <div style="grid-column: span 2; text-align: center;">
+                    <button type="submit" class="btn-primary">Book Appointment</button>
+                </div>
+            </form>
+        </section>
+
+        <!-- Booking History Section -->
+        <section id="booking-history" class="section">
+            <h2><i class="fas fa-history"></i> Booking History</h2>
+            <table class="booking-table">
+                <thead>
+                    <tr>
+                        <th>Date & Time</th>
+                        <th>Doctor</th>
+                        <th>Department</th>
+                        <th>Reason</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>May 15, 2023 - 10:00 AM</td>
+                        <td>Dr. Darlene Robertson</td>
+                        <td>Cardiology</td>
+                        <td>Routine Checkup</td>
+                        <td><span class="status completed">Completed</span></td>
+                    </tr>
+                    <tr>
+                        <td>June 22, 2023 - 2:30 PM</td>
+                        <td>Dr. Esther Howard</td>
+                        <td>Neurology</td>
+                        <td>Headache Consultation</td>
+                        <td><span class="status confirmed">Confirmed</span></td>
+                    </tr>
+                    <tr>
+                        <td>July 5, 2023 - 11:15 AM</td>
+                        <td>Dr. Ralph Cooper</td>
+                        <td>Orthopedics</td>
+                        <td>Knee Pain</td>
+                        <td><span class="status pending">Pending</span></td>
+                    </tr>
+                    <tr>
+                        <td>August 12, 2023 - 9:00 AM</td>
+                        <td>Dr. Brittany Jenkins</td>
+                        <td>Dermatology</td>
+                        <td>Skin Allergy</td>
+                        <td><span class="status confirmed">Confirmed</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Medical Reports Section -->
+        <section id="medical-reports" class="section">
+            <h2><i class="fas fa-file-medical"></i> Medical Reports</h2>
+            <div class="reports-grid">
+                <div class="report-card">
+                    <h4>Blood Test Report</h4>
+                    <p><strong>Date:</strong> May 15, 2023</p>
+                    <p><strong>Lab:</strong> MediCo Diagnostic Center</p>
+                    <p><strong>Status:</strong> Completed</p>
+                    <button class="download-btn"><i class="fas fa-download"></i> Download</button>
+                </div>
+                <div class="report-card">
+                    <h4>CT Scan Report</h4>
+                    <p><strong>Date:</strong> April 10, 2023</p>
+                    <p><strong>Lab:</strong> Radiant Imaging Center</p>
+                    <p><strong>Status:</strong> Completed</p>
+                    <button class="download-btn"><i class="fas fa-download"></i> Download</button>
+                </div>
+                <div class="report-card">
+                    <h4>ECG Report</h4>
+                    <p><strong>Date:</strong> March 22, 2023</p>
+                    <p><strong>Lab:</strong> MediCo Diagnostic Center</p>
+                    <p><strong>Status:</strong> Completed</p>
+                    <button class="download-btn"><i class="fas fa-download"></i> Download</button>
+                </div>
+                <div class="report-card">
+                    <h4>Ultrasound Report</h4>
+                    <p><strong>Date:</strong> February 8, 2023</p>
+                    <p><strong>Lab:</strong> Radiant Imaging Center</p>
+                    <p><strong>Status:</strong> Completed</p>
+                    <button class="download-btn"><i class="fas fa-download"></i> Download</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Support Center Section -->
+        <section id="support-center" class="section">
+            <h2><i class="fas fa-headset"></i> Support Center</h2>
+            <p>If you need any assistance, please contact our support team through any of the following channels:</p>
+
+            <div class="support-options">
+                <div class="support-option">
+                    <i class="fas fa-phone"></i>
+                    <h3>Call Support</h3>
+                    <p>Speak directly with our support team</p>
+                    <button class="contact-btn">Call Now</button>
+                </div>
+                <div class="support-option">
+                    <i class="fas fa-envelope"></i>
+                    <h3>Email Support</h3>
+                    <p>Send us an email and we'll respond quickly</p>
+                    <button class="contact-btn">Send Email</button>
+                </div>
+                <div class="support-option">
+                    <i class="fas fa-question-circle"></i>
+                    <h3>FAQs</h3>
+                    <p>Find answers to common questions</p>
+                    <button class="contact-btn">View FAQs</button>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
